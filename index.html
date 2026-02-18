@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Cards with Filters</title>
+<link rel="stylesheet" href="main.css">
+<style>
+ 
+</style>
+</head>
+<body>
+    <div class="text">
+      <img src="./img/20250704_025059.jpg">
+        <h3>
+            What features would you like to have the laptop you are buying ?
+        </h3>
+      </div>
+<div class="container">
+  
+  <div class="filters">
+    <h3>Filters</h3>
+
+    <label for="price-filter">Price:</label>
+    <select id="price-filter">
+      <option value="">All</option>
+      <option value="0-500">Up to $500</option>
+      <option value="501-1000">$501 - $1000</option>
+      <option value="1001-2000">$1001 - $2000</option>
+      <option value="2001-3000">$2001+</option>
+    </select>
+
+    <label for="ram-filter">RAM:</label>
+    <select id="ram-filter">
+      <option value="">All</option>
+      <option value="8">8 GB</option>
+      <option value="16">16 GB</option>
+      <option value="32">32 GB</option>
+      <option value="64">64 GB</option>
+    </select>
+
+    <label for="processor-filter">Processor:</label>
+    <select id="processor-filter">
+      <option value="">All</option>
+      <option value="Intel">Intel</option>
+      <option value="AMD">AMD</option>
+    </select>
+
+    <label for="storage-filter">Storage:</label>
+    <select id="storage-filter">
+      <option value="">All</option>
+      <option value="512">512 GB</option>
+      <option value="1">1 TB</option>
+      <option value="2">2 TB</option>
+      <option value="4">4 TB</option>
+      <option value="12">12 TB</option>
+    </select>
+
+    <label for="color">color:</label>
+    <select id="color-filter">
+      <option value="">All</option>
+      <option value="black">Black</option>
+      <option value="silver">Silver</option>
+      <option value="gray">Gray</option>
+      <option value="glacier-silver">Glacier Silver</option>
+      <option value="sky-blue">Sky Blue</option>
+      <option value="meteor-silver">Meteor Silver</option>
+      <option value="ceramic-white">Ceramic White</option>
+      <option value="mineral-silver">Mineral Silver</option>
+      <option value="natural-silver">Natural Silver</option>
+    </select>
+
+     <div class="filters extra-box">
+        <h3>More Options</h3>
+          <p>If you want to have a better selection based on all the features each laptop has, press the button:</p>
+             <button id="show-table-btn" onclick="window.location.href='table.html'">
+                 Show All in Table
+             </button>
+     </div>
+
+  </div>
+
+   <div id="product-container"></div>
+</div>  
+
+
+
+
+    <script src="./data.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>

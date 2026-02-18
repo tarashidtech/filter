@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products Table</title>
+  <link rel="stylesheet" href="main.css">
+ 
+</head>
+<body>
+  <!-- دکمه برگشت -->
+  <a href="index.html" class="back-btn">⬅ Back to Products</a>
+
+  <h2 style="text-align:center; margin-bottom:20px; color: #206605;">All Laptops in Table View</h2>
+
+  <table id="products-table">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Price</th>
+        <th>Processor</th>
+        <th>RAM</th>
+        <th>Storage</th>
+        <th>Graphics</th>
+        <th>Display</th>
+        <th>Colors</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- با جاوااسکریپت پر میشه -->
+    </tbody>
+  </table>
+
+  <script src="data.js"></script>
+  <script>
+    const tbody = document.querySelector("#products-table tbody");
+
+    products.forEach(p => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td>${p.title}</td>
+        <td>${p.price}</td>
+        <td>${p.specs.processor}</td>
+        <td>${p.specs.ram}</td>
+        <td>${p.specs.storage}</td>
+        <td>${p.specs.graphics}</td>
+        <td>${p.specs.display}</td>
+        <td>${p.colors.join(", ")}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+  </script>
+
+</body>
+</html>

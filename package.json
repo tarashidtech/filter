@@ -1,0 +1,15 @@
+{
+  "name": "filter_project",
+  "version": "1.0.0",
+  "description": "This project filters on different items. It also reports all items separately in a table.",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "OLDOOZREZAIE",
+  "license": "ISC",
+  "keywords": [],
+  "dependencies": {
+    "swiper": "^12.1.2"
+  }
+}
